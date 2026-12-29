@@ -3,9 +3,9 @@
   "version": "13.0.0",
   "private": true,
   "scripts": {
-    "build-native": "napi build --platform -p next-swc-napi --cargo-name next_swc_napi --features plugin --js false native",
-    "build-native-no-plugin": "napi build --platform -p next-swc-napi --cargo-name next_swc_napi --js false native",
-    "build-wasm": "wasm-pack build crates/wasm --scope=next"
+    "build-native": "node init && napi build --platform -p next-swc-napi --cargo-name next_swc_napi --features plugin --js false native",
+    "build-native-no-plugin": "node init && napi build --platform -p next-swc-napi --cargo-name next_swc_napi --js false native",
+    "build-wasm": "node init && wasm-pack build crates/wasm --scope=next"
   },
   "napi": {
     "name": "next-swc",

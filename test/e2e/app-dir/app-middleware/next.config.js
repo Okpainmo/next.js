@@ -4,4 +4,4 @@ module.exports = {
     legacyBrowsers: false,
     browsersListForSwc: true,
   },
-}
+};

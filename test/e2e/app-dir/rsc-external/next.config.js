@@ -5,4 +5,4 @@ module.exports = {
     serverComponentsExternalPackages: ['conditional-exports-optout'],
     transpilePackages: ['untranspiled-module'],
   },
-}
+};
