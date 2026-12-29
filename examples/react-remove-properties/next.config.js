@@ -7,4 +7,4 @@ module.exports = {
     // JavaScript `RegExp`s. See https://docs.rs/regex.
     // reactRemoveProperties: { properties: ['^data-custom$'] },
   },
-}
+};

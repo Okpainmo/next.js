@@ -635,4 +635,4 @@ module.exports = {
       },
     ]
   },
-}
+};

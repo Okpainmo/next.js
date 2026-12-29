@@ -7,4 +7,4 @@ module.exports = {
     // Uncomment this to suppress all logs.
     // removeConsole: true,
   },
-}
+};

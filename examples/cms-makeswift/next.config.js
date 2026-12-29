@@ -6,4 +6,4 @@ const nextConfig = {
   swcMinify: true,
 }
 
-module.exports = withMakeswift(nextConfig)
+module.exports = withMakeswift(nextConfig);
