@@ -1,8 +1,8 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build"
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build"
   },
   "dependencies": {
     "next": "latest",

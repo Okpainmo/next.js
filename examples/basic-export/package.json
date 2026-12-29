@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "next build && next export",
-    "start": "next start"
+    "dev": "node initiate && next",
+    "build": "node initiate && next build && next export",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "next": "latest",

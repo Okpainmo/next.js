@@ -1,11 +1,11 @@
 {
   "private": true,
   "scripts": {
-    "dev": "concurrently \"bsb -clean-world -make-world -w\" \"next dev\"",
-    "dev:reason": "bsb -clean-world -make-world -w",
-    "dev:next": "next dev",
-    "build": "bsb -clean-world -make-world && next build",
-    "start": "next start"
+    "dev": "node initiate && concurrently \"bsb -clean-world -make-world -w\" \"next dev\"",
+    "dev:reason": "node initiate && bsb -clean-world -make-world -w",
+    "dev:next": "node initiate && next dev",
+    "build": "node initiate && bsb -clean-world -make-world && next build",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "next": "latest",

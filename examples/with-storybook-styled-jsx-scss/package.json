@@ -1,12 +1,12 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
     "type-check": "tsc",
     "storybook": "start-storybook -p 6006 --no-dll",
-    "build-storybook": "build-storybook --no-dll"
+    "build-storybook": "node initiate && build-storybook --no-dll"
   },
   "dependencies": {
     "next": "latest",

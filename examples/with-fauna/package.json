@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "yarn setup && next build",
-    "start": "next start",
+    "dev": "node initiate && next",
+    "build": "node initiate && yarn setup && next build",
+    "start": "node initiate && next start",
     "setup": "node ./scripts/setup.js"
   },
   "dependencies": {

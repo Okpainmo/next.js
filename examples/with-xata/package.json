@@ -1,10 +1,10 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "start:xata": "xata init --schema=schema.template.json --codegen=utils/xata.codegen.ts",
+    "dev": "node initiate && next dev",
+    "build": "node initiate && next build",
+    "start": "node initiate && next start",
+    "start:xata": "node initiate && xata init --schema=schema.template.json --codegen=utils/xata.codegen.ts",
     "poststart:xata": "xata codegen",
     "xata": "xata codegen"
   },

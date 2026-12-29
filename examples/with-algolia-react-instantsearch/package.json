@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "next",
-    "build": "cross-env NODE_ENV=development next build",
-    "start": "next start"
+    "dev": "node initiate && next",
+    "build": "node initiate && cross-env NODE_ENV=development next build",
+    "start": "node initiate && next start"
   },
   "dependencies": {
     "algoliasearch": "4.3.0",
